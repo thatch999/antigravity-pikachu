@@ -1,0 +1,12 @@
+# Dependencies
+node_modules/
+antigravity-plugin/node_modules/
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Runtime / Local state
+antigravity-plugin/data/
+*.log

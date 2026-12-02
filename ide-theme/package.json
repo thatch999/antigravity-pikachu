@@ -1,0 +1,37 @@
+{
+  "name": "pikachu-neon-theme",
+  "displayName": "Pikachu Neon Yellow Theme",
+  "description": "Electric Neon Yellow & Midnight Cyber theme inspired by cute Pikachu, built for Antigravity IDE.",
+  "version": "1.0.0",
+  "publisher": "murphy",
+  "icon": "assets/icon.png",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "pikachu",
+    "neon",
+    "yellow",
+    "cyberpunk",
+    "dark",
+    "glow",
+    "antigravity"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Pikachu Neon Yellow",
+        "uiTheme": "vs-dark",
+        "path": "./themes/pikachu-neon-yellow-color-theme.json"
+      },
+      {
+        "label": "Pikachu Neon Yellow (Soft Glow)",
+        "uiTheme": "vs-dark",
+        "path": "./themes/pikachu-neon-soft-color-theme.json"
+      }
+    ]
+  }
+}

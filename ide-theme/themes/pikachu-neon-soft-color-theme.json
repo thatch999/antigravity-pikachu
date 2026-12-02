@@ -1,0 +1,122 @@
+{
+  "$schema": "vscode://schemas/color-theme",
+  "name": "Pikachu Neon Yellow (Soft Glow)",
+  "type": "dark",
+  "semanticHighlighting": true,
+  "colors": {
+    "focusBorder": "#FFD93D",
+    "foreground": "#F7F4E8",
+    "disabledForeground": "#76748F",
+    "widget.border": "#FFD93D44",
+    "widget.shadow": "#00000055",
+    "selection.background": "#FFD93D33",
+    "descriptionForeground": "#B5B1C9",
+    "errorForeground": "#FF4D79",
+    "icon.foreground": "#FFD93D",
+
+    "button.background": "#FFD93D",
+    "button.foreground": "#12121C",
+    "button.hoverBackground": "#FFE666",
+
+    "activityBar.background": "#0E0E17",
+    "activityBar.foreground": "#FFD93D",
+    "activityBar.inactiveForeground": "#777494",
+    "activityBar.activeBorder": "#FFD93D",
+    "activityBarBadge.background": "#FF4D79",
+    "activityBarBadge.foreground": "#FFFFFF",
+
+    "sideBar.background": "#12121D",
+    "sideBar.foreground": "#EAE6F5",
+    "sideBar.border": "#FFD93D22",
+    "sideBarTitle.foreground": "#FFD93D",
+    "sideBarSectionHeader.background": "#191928",
+    "sideBarSectionHeader.foreground": "#FFD93D",
+
+    "editorGroupHeader.tabsBackground": "#12121D",
+    "tab.activeBackground": "#171726",
+    "tab.activeForeground": "#FFD93D",
+    "tab.activeBorderTop": "#FFD93D",
+    "tab.inactiveBackground": "#12121D",
+    "tab.inactiveForeground": "#8885A3",
+
+    "editor.background": "#151522",
+    "editor.foreground": "#F7F4E8",
+    "editorLineNumber.foreground": "#595673",
+    "editorLineNumber.activeForeground": "#FFD93D",
+    "editorCursor.foreground": "#FFD93D",
+    "editor.selectionBackground": "#FFD93D33",
+    "editor.lineHighlightBackground": "#1E1E30",
+    "editorIndentGuide.background1": "#26243B",
+    "editorIndentGuide.activeBackground1": "#FFD93D66",
+    "editorBracketHighlight.foreground1": "#FFD93D",
+    "editorBracketHighlight.foreground2": "#38E8FF",
+    "editorBracketHighlight.foreground3": "#FF4D79",
+    "editorBracketHighlight.foreground4": "#5CFFAA",
+
+    "panel.background": "#12121D",
+    "panel.border": "#FFD93D33",
+    "panelTitle.activeBorder": "#FFD93D",
+    "panelTitle.activeForeground": "#FFD93D",
+
+    "statusBar.background": "#1A1A2B",
+    "statusBar.foreground": "#FFD93D",
+    "statusBar.border": "#FFD93D44",
+    "statusBar.debuggingBackground": "#FF4D79",
+    "statusBar.debuggingForeground": "#FFFFFF",
+
+    "titleBar.activeBackground": "#0E0E17",
+    "titleBar.activeForeground": "#FFD93D",
+    "titleBar.border": "#FFD93D22",
+
+    "terminal.background": "#12121D",
+    "terminal.foreground": "#F7F4E8",
+    "terminalCursor.foreground": "#FFD93D",
+    "terminal.ansiYellow": "#FFD93D",
+    "terminal.ansiRed": "#FF4D79",
+    "terminal.ansiGreen": "#5CFFAA",
+    "terminal.ansiCyan": "#38E8FF",
+    "terminal.ansiMagenta": "#CFA0FF"
+  },
+  "tokenColors": [
+    {
+      "name": "Comments",
+      "scope": ["comment", "punctuation.definition.comment"],
+      "settings": { "foreground": "#7D7A9C", "fontStyle": "italic" }
+    },
+    {
+      "name": "Keywords",
+      "scope": ["keyword", "storage.type", "storage.modifier"],
+      "settings": { "foreground": "#FFD93D", "fontStyle": "bold" }
+    },
+    {
+      "name": "Functions",
+      "scope": ["entity.name.function", "support.function"],
+      "settings": { "foreground": "#FFF07C" }
+    },
+    {
+      "name": "Types & Classes",
+      "scope": ["entity.name.class", "entity.name.type", "support.type"],
+      "settings": { "foreground": "#38E8FF", "fontStyle": "bold" }
+    },
+    {
+      "name": "Strings",
+      "scope": ["string"],
+      "settings": { "foreground": "#5CFFAA" }
+    },
+    {
+      "name": "Numbers & Constants",
+      "scope": ["constant.numeric", "constant.language"],
+      "settings": { "foreground": "#CFA0FF" }
+    },
+    {
+      "name": "Tags",
+      "scope": ["entity.name.tag"],
+      "settings": { "foreground": "#FF4D79" }
+    },
+    {
+      "name": "Properties",
+      "scope": ["variable.other.property", "support.type.property-name"],
+      "settings": { "foreground": "#FFC966" }
+    }
+  ]
+}
